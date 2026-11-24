@@ -1,0 +1,149 @@
+{
+    "schema_version":  1,
+    "snapshot_date":  "2026-11-24",
+    "release_tag":  "data-2026-11-24",
+    "original_file_count":  11,
+    "original_total_bytes":  15686861779,
+    "files":  [
+                  {
+                      "path":  "data/owt_merges.pkl",
+                      "size":  371711,
+                      "sha256":  "9fb32f8f7dfe0ab79599dbb75b68d3374c9d87210eb05f402bc8f0156047925a",
+                      "modified_utc":  "2026-10-28T12:22:57.1297516Z"
+                  },
+                  {
+                      "path":  "data/owt_train.txt",
+                      "size":  11920511059,
+                      "sha256":  "bbeb7f291a981ecfd5cf44b84d0f654b9e96c53dff99f2556b7d2cccaf8c1918",
+                      "modified_utc":  "2024-04-01T16:22:54.0000000Z"
+                  },
+                  {
+                      "path":  "data/owt_valid.npy",
+                      "size":  132593628,
+                      "sha256":  "2309730962c753843faf9ad58e62680bc8f6b2783492505dcb8cb5d1cf25c3e4",
+                      "modified_utc":  "2026-10-31T06:57:57.2565423Z"
+                  },
+                  {
+                      "path":  "data/owt_valid.txt",
+                      "size":  289998753,
+                      "sha256":  "2406f278e71829d273b315e9b403285baea7022b26a96d2728dd8b776ea40660",
+                      "modified_utc":  "2024-04-01T16:22:55.0000000Z"
+                  },
+                  {
+                      "path":  "data/owt_vocab.pkl",
+                      "size":  393898,
+                      "sha256":  "7f62ee576096154dfdb78a90804e32aaa68e6531d805cec8bc5cc4552621d612",
+                      "modified_utc":  "2026-10-28T12:22:57.1193791Z"
+                  },
+                  {
+                      "path":  "data/tiny_merges.pkl",
+                      "size":  109722,
+                      "sha256":  "fa40e34f6e0e9152bb939001925f8379323b591b6a00b6bb2b94885c38baaa46",
+                      "modified_utc":  "2026-10-31T03:14:58.1827525Z"
+                  },
+                  {
+                      "path":  "data/tiny_train.npy",
+                      "size":  1081587070,
+                      "sha256":  "e0a3a394f4c6415be164690a373a8ebd1c7f6a3b659b25d22d09fc5ccafca6af",
+                      "modified_utc":  "2026-10-31T06:45:12.0850137Z"
+                  },
+                  {
+                      "path":  "data/tiny_valid.npy",
+                      "size":  10922462,
+                      "sha256":  "270d2c007e69ac572da61fb86a933b1532be03a600e65f988e1b6b35e27cc55b",
+                      "modified_utc":  "2026-10-31T06:45:55.4976018Z"
+                  },
+                  {
+                      "path":  "data/tiny_vocab.pkl",
+                      "size":  117713,
+                      "sha256":  "af3b12899eab6384f5364c29022e0f6e97a706f916352400ef249794e92d909b",
+                      "modified_utc":  "2026-10-31T03:14:58.1711836Z"
+                  },
+                  {
+                      "path":  "data/TinyStoriesV2-GPT4-train.txt",
+                      "size":  2227753162,
+                      "sha256":  "6418d412de72888f52b5142c761ac21a582f7d1166f0bfbdb5f03ccfdec90443",
+                      "modified_utc":  "2026-10-25T01:05:40.3964605Z"
+                  },
+                  {
+                      "path":  "data/TinyStoriesV2-GPT4-valid.txt",
+                      "size":  22502601,
+                      "sha256":  "6874bae9a4c1a4e7edcf0e53b86c17817e9cf881fc75ff2368da457b80c0585d",
+                      "modified_utc":  "2026-10-24T11:55:35.1475111Z"
+                  }
+              ],
+    "archive":  {
+                    "name":  "data-2026-11-24.tar.gz",
+                    "format":  "tar+gzip",
+                    "size":  6703677464,
+                    "sha256":  "beb6bdbab021d69f1b03a4f0b7eb157a0c24d6eb6662cf02ff4ae46144faab02",
+                    "part_size_bytes":  536870912,
+                    "parts":  [
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part001",
+                                      "size":  536870912,
+                                      "sha256":  "be473ec29f7662bd94230ae4b73c40b35806eae022e04993e3c27a7c3ad579f1"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part002",
+                                      "size":  536870912,
+                                      "sha256":  "27f67babae943f1bc3b0f72c588c84cee7e5cfac0a61dc771775361df3a81e68"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part003",
+                                      "size":  536870912,
+                                      "sha256":  "a393e0c195a141f3eab2f45501c6fa0b8c93b27f9d5ad0f579e0f63aab768148"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part004",
+                                      "size":  536870912,
+                                      "sha256":  "7aadd0b2ffb1fb4295f901c99d438430789bde9f93ce241b4bab5d8d14da04a0"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part005",
+                                      "size":  536870912,
+                                      "sha256":  "e4079762d371d1023688044039982b7488118cd5bf850311d27e34575bbb30b6"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part006",
+                                      "size":  536870912,
+                                      "sha256":  "db2ff18eacadc801ec0d2efe937ec8f5969972ebb283542e1013966cd8cecfbe"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part007",
+                                      "size":  536870912,
+                                      "sha256":  "e7a4d9d0aaf00d9cff1a91a8995d9dad1139b815982df98261a14b080e24b888"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part008",
+                                      "size":  536870912,
+                                      "sha256":  "acaca4abe1126df9293d1092c2ad06bab546df9136993bfa485ac5a64b6ecd90"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part009",
+                                      "size":  536870912,
+                                      "sha256":  "e8db2ae2706a16c10b24535a0970f381f13e39b45ed5b5acc63e38090bfeb7e9"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part010",
+                                      "size":  536870912,
+                                      "sha256":  "5c08ace40a064e0a3bd64ffad0b1f5e3d5636bdaea83645904d9595aea5ad88a"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part011",
+                                      "size":  536870912,
+                                      "sha256":  "5a05aa0824ec248e534a4b83f71c3bfa9a5a82b288c97a1488dee69cf6127333"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part012",
+                                      "size":  536870912,
+                                      "sha256":  "6fcd40dc237767030b3b99b09dee5daaeb7c87b5a216be65c42b3994a1b0459c"
+                                  },
+                                  {
+                                      "name":  "data-2026-11-24.tar.gz.part013",
+                                      "size":  261226520,
+                                      "sha256":  "d2c2d85c0fc437ea494d7458e7cd883a9aaf3b581fe0a6e98adcc6b761cc7ea8"
+                                  }
+                              ]
+                }
+}
