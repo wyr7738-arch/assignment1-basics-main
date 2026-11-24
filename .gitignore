@@ -162,7 +162,11 @@ cython_debug/
 .ruff_cache/
 *.zip
 
-data/
+/data/*
+!/data/*.pkl
+!/data/README.md
+!/data/manifest.json
+/.upload-data/
 __pycache__
 
 # Local training artifacts and editor settings
