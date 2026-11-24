@@ -1,3 +1,13 @@
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-gpu", marker = "sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-gpu"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
 [project]
 name = "cs336_basics"
 version = "26.0.0"
@@ -14,11 +24,11 @@ dependencies = [
     "pytest-timeout",
     "regex>=2026.3.32", # more powerful regex than the builtin `re` module
     "tiktoken>=0.12.0",
-    "torch~=2.11.0",
     "tqdm>=4.67",
     "wandb>=0.25",
     "ty>=0.0.26",
     "ruff>=0.15.8",
+    "torch>=2.5.1",
 ]
 
 [build-system]
